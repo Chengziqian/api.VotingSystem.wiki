@@ -6,7 +6,7 @@
 
 key | type | required | comment
 ---|---|---|---
-vote | object<options_id: count> | 投票信息
+vote | object<options_id: count> | ✓ | 投票信息
 
 ### Authorization
 
