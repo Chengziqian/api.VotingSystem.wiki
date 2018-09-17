@@ -15,7 +15,7 @@ password | string | ✓ | 密码（sha1加密后）
 ### Response
 
 key | type | comment
----|---|---|---
+---|---|---
 token | string | 用户的 Api-Token
 
 ```
