@@ -5,7 +5,7 @@
 ### Request
 
 key | type | required | comment
----|---|---|---
+---|---|---
 username(模糊查询) | string | ✓ | 用户名
 
 
