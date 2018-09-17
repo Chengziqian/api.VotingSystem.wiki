@@ -50,8 +50,8 @@ Welcome to the api.VotingSystem wiki!
 
 ### 投票
 + `POST`|`GET` [vote](api/vote) 发起投票|获取当前用户发起的所有投票的信息
-+ `GET` [vote/{id}/result] 获取投票结果
++ `GET` [vote/{id}/result](api/vote/{id}/result) 获取投票结果
 
 ### 预设群组
 
-+ `POST`|`GET` [group] 创建预设群组|获取当前用户已创建的预设群组
++ `POST`|`GET` [group](api/group) 创建预设群组|获取当前用户已创建的预设群组
