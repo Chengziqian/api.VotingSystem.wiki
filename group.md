@@ -8,6 +8,7 @@ key | type | required | comment
 ---|---|---|---
 name | string | ✓ | 群组名字
 type | string | ✓ |群组类型("users","options")
+content | array<user_id|option_name> | ✓ | 群组内容
 
 ### Authorization
 
