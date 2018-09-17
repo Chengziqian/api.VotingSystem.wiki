@@ -14,7 +14,7 @@ key | type | required | comment
 ### Response
 
 key | type | comment
----|---|---|---
+---|---|---
 id | int | 用户id
 access | int | 用户权限(0:普通用户，1:超级管理员)
 username | string | 用户名
