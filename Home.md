@@ -41,17 +41,17 @@ Welcome to the api.VotingSystem wiki!
 ```
 
 ### 用户
-+ `GET` [auth](api/auth) 获取已登陆用户信息
-+ `POST` [auth/login](api/auth/login) 用户登录
-+ `POST` [auth/register](api/auth/register) 注册
-+ `PUT` [user/changePwd](api/user/changePwd) 修改密码
-+ `PUT` [user/profile](api/user/profile) 修改用户信息
-+ `GET` [user/{id}](api/user/{id}) 获取用户信息
++ `GET` [auth](auth) 获取已登陆用户信息
++ `POST` [auth/login](login) 用户登录
++ `POST` [auth/register](register) 注册
++ `PUT` [user/changePwd](changePwd) 修改密码
++ `PUT` [user/profile](profile) 修改用户信息
++ `GET` [user/{id}](userId) 获取用户信息
 
 ### 投票
-+ `POST`|`GET` [vote](api/vote) 发起投票|获取当前用户发起的所有投票的信息
-+ `GET` [vote/{id}/result](api/vote/{id}/result) 获取投票结果
++ `POST`|`GET` [vote](vote) 发起投票|获取当前用户发起的所有投票的信息
++ `GET` [vote/{id}/result](result) 获取投票结果
 
 ### 预设群组
 
-+ `POST`|`GET` [group](api/group) 创建预设群组|获取当前用户已创建的预设群组
++ `POST`|`GET` [group](group) 创建预设群组|获取当前用户已创建的预设群组
