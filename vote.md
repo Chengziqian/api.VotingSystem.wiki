@@ -28,7 +28,7 @@ id | int | 投票活动id
 }
 ```
 
-## `GET` 获取投票信息
+## `GET` 获取当前用户发起的所有投票信息和公开投票信息
 
 ### Request
 
@@ -52,12 +52,16 @@ end_time | string | 投票截止时间
 type | int | 类型(0:公开, 1: 私有)
 
 ```
-{
-  id: 1,
-  name: "vote",
-  introduction: "iii",
-  start_time: "2018-09-19 12:22:23",
-  end_time: "2018-09-19 12:22:23"
-  type: 1
-}
+[
+  {
+    id: 1,
+    name: "vote",
+    introduction: "iii",
+    start_time: "2018-09-19 12:22:23",
+    end_time: "2018-09-19 12:22:23"
+    type: 1
+  },
+  {...},
+  ...
+]
 ```
