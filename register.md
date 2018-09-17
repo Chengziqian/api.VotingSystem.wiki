@@ -5,7 +5,7 @@
 ### Request
 
 key | type | required |comment
----|---|---|---|---|---
+---|---|---|---
 password | string | ✓ | 密码（sha1加密后）
 username | string | ✓ | 用户名
 
@@ -13,7 +13,7 @@ username | string | ✓ | 用户名
 ### Response
 
 key | type | comment
----|---|---|---
+---|---|---
 token | string | 用户的 Api-Token
 
 ```
