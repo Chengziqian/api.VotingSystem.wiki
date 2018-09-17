@@ -45,7 +45,6 @@ Welcome to the api.VotingSystem wiki!
 + `POST` [auth/login](login) 用户登录
 + `POST` [auth/register](register) 注册
 + `PUT` [user/changePwd](changePwd) 修改密码
-+ `PUT` [user/profile](profile) 修改用户信息
 + `GET` [user/{id}](userId) 获取用户信息
 
 ### 投票
