@@ -12,7 +12,7 @@ start_time | string | ✓ | 投票开始时间
 end_time | string | ✓ | 投票截止时间
 type | int | ✓ | 类型(0:公开, 1: 私有)
 member | array<user_id> | (type===1) | 成员
-
+count | int | ✓ | 每人票数
 ### Authorization
 
 + Logined
