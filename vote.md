@@ -11,7 +11,7 @@ introduction | string |  | 简介
 start_time | string | ✓ | 投票开始时间
 end_time | string | ✓ | 投票截止时间
 type | int | ✓ | 类型(0:公开, 1: 私有)
-member | array<user_id> | (type===1) | 成员
+options | array<string> | ✓ | 选项
 count | int | ✓ | 每人票数
 ### Authorization
 
@@ -49,7 +49,6 @@ name | string | 投票名称
 introduction | string | 简介
 start_time | string | 投票开始时间
 end_time | string | 投票截止时间
-type | int | 类型(0:公开, 1: 私有)
 
 ```
 [
@@ -59,7 +58,6 @@ type | int | 类型(0:公开, 1: 私有)
     introduction: "iii",
     start_time: "2018-09-19 12:22:23",
     end_time: "2018-09-19 12:22:23"
-    type: 1
   },
   {...},
   ...
