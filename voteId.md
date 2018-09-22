@@ -1,23 +1,5 @@
 # vote/{id}
 
-## `POST` 投票
-
-### Request
-
-key | type | required | comment
----|---|---|---
-vote | object<options_id: count> | ✓ | 投票信息
-
-### Authorization
-
-+ Logined
-
-
-### Response
-
-key | type | comment
----|---|---
-
 ## `GET` 获取投票信息
 
 ### Request
