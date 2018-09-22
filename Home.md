@@ -54,3 +54,4 @@ Welcome to the api.VotingSystem wiki!
 ### 预设群组
 
 + `POST`|`GET` [group](group) 创建预设群组|获取当前用户已创建的预设群组
++ `GET` [group/{id}](groupId) 获取某个群组的详细信息
