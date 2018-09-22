@@ -49,7 +49,7 @@ Welcome to the api.VotingSystem wiki!
 + `GET` [user](user) 搜索用户
 ### 投票
 + `POST`|`GET` [vote](vote) 发起投票|获取当前用户发起的所有投票的信息
-+ `GET`|`DELETE` [vote/{id}](voteId) 获取某次投票信息|删除某次投票
++ `POST`|`GET`|`DELETE` [vote/{id}](voteId) 投票|获取某次投票信息|删除某次投票
 + `GET` [vote/{id}/result](result) 获取投票结果
 ### 预设群组
 
