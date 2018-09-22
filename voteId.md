@@ -1,5 +1,7 @@
 # vote/{id}
 
+
+
 ## `GET` 获取投票信息
 
 ### Request
@@ -29,15 +31,18 @@ options | string | 选项
     introduction: "iii",
     start_time: "2018-09-19 12:22:23",
     end_time: "2018-09-19 12:22:23",
-    "options": [
+    options: [
         {
-          "name": "OptionsA"
+          id: 1,
+          name: "OptionsA"
         },
         {
-          "name": "OptionsB"
+          id: 2,
+          name: "OptionsB"
         },
         {
-          "name": "OptionsC"
+          id: 3,
+          name: "OptionsC"
         }
     ]
   }
