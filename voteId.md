@@ -1,5 +1,21 @@
 # vote/{id}
 
+## `POST` 投票
+
+### Request
+
+key | type | required | comment
+---|---|---|---
+options | array<id> |  | 投票的选项
+### Authorization
+
++ Logined
+
+
+### Response
+
+key | type | comment
+---|---|---
 
 
 ## `GET` 获取投票信息
