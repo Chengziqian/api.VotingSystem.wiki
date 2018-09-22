@@ -49,7 +49,6 @@ options | string | 选项
 
 key | type | required | comment
 ---|---|---|---
-id | int | ✓ | id
 
 ### Authorization
 
