@@ -59,12 +59,15 @@ options | string | 选项
     end_time: "2018-09-19 12:22:23",
     options: [
         {
+          id: 1,
           name: "OptionsA"
         },
         {
+          id: 2,
           name: "OptionsB"
         },
         {
+          id: 3,
           name: "OptionsC"
         }
     ]
