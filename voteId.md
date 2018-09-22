@@ -6,7 +6,7 @@
 
 key | type | required | comment
 ---|---|---|---
-options | array<id> |  | 投票的选项
+options | array(id) | ✓ | 投票的选项
 ### Authorization
 
 + Logined
