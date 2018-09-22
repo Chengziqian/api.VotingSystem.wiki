@@ -16,7 +16,7 @@ vote | object<options_id: count> | ✓ | 投票信息
 ### Response
 
 key | type | comment
-
+---|---|---
 
 ## `GET` 获取投票信息
 
