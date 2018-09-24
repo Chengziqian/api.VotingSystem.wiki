@@ -51,6 +51,7 @@ Welcome to the api.VotingSystem wiki!
 + `POST`|`GET` [vote](vote) 发起投票|获取当前用户发起的所有投票的信息
 + `POST`|`GET`|`DELETE` [vote/{id}](voteId) 投票|获取某次投票信息|删除某次投票
 + `GET` [vote/{id}/result](result) 获取投票结果
++ `GET` [vote/{id}/isVoted](isVoted) 获取投票结果
 ### 预设群组
 
 + `POST`|`GET` [group](group) 创建预设群组|获取当前用户已创建的预设群组
